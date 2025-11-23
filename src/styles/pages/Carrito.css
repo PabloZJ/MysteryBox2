@@ -1,0 +1,117 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.cart-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.cart-container {
+    flex: 1;
+    margin: 2rem auto; 
+    max-width: 1000px;
+    padding: 1.5rem; 
+}
+
+.cart-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 0.8rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 0.95rem;
+}
+
+.cart-table th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+    color: #333;
+}
+
+.cart-table tr:hover {
+    background-color: #f9f9f9;
+    transition: background-color 0.2s ease;
+}
+
+.cart-total {
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.cart-buttons .custom-btn {
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.cart-buttons .custom-btn:hover {
+    opacity: 0.9;
+}
+
+.cart-buttons .btn-outline-danger {
+    border: 1px solid #dc3545;
+    background-color: #fff;
+    color: #dc3545;
+}
+
+.cart-buttons .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.cart-buttons .btn-success {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+}
+
+.cart-buttons .btn-success:hover {
+    background-color: #218838;
+    color: #fff;
+}
+
+.cart-empty {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 5rem;
+}
+
+@media (max-width: 768px) {
+    .cart-table th,
+    .cart-table td {
+        font-size: 0.85rem;
+        padding: 0.6rem 0.8rem;
+    }
+
+    .cart-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

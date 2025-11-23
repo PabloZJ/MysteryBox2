@@ -1,0 +1,70 @@
+.login-page {
+    max-width: 450px;
+    margin: 5rem auto;
+    background: #fff;
+    padding: 2rem 2.5rem 2.5rem 2.5rem;
+    border-radius: 1rem;
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.088),
+        0 -4px 12px rgba(0,0,0,0.088),
+        4px 0 12px rgba(0,0,0,0.088),
+        -4px 0 12px rgba(0,0,0,0.088);
+}
+
+.login-page h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.login-icon-container {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.login-icon {
+    font-size: 6rem;
+    color: #000;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+}
+
+.custom-form .custom-input {
+    border-radius: 8px;
+    padding: 0.5rem 0.8rem;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    outline: none;
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.custom-form .custom-input:focus {
+    border-color: #9a47a0;
+    box-shadow: 0 0 6px rgba(154,71,160,0.3);
+}
+
+.btn-primary {
+    background-color: #9a47a0;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+    background-color: #762c7c;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+    text-align: center;
+}

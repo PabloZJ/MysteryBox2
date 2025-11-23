@@ -1,0 +1,55 @@
+.custom-navbar {
+    background-color: #333;
+    padding: 0.6rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-mysterybox {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #fff;
+    letter-spacing: 1px;
+}
+.logo-mysterybox span {
+    color: #9a47a0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.nav-link:hover {
+    color: #9a47a0;
+}
+
+.btn-register {
+    background-color: #9a47a0;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+.btn-register:hover {
+    background-color: #762c7c;
+}
+
+@media (max-width: 768px) {
+    .custom-navbar {
+        padding: 0.5rem 0.8rem;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+}
